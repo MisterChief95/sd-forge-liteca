@@ -1,0 +1,24 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
